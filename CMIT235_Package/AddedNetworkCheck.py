@@ -1,7 +1,8 @@
 # ----------------------------------------------------------------------------
 # Name: Andre Bieller
-# Description: Inheritance test. Adds new method to the parent/child chain. 
-# Date: December 6th, 2026
+# Assignment 7: Advanced Functions
+# Description: Test driver to simulate network traffic
+# Date: December 11th, 2026
 # ---------------------------------------------------------------------------
 import csv
 
@@ -19,3 +20,7 @@ class AddedNetworkCheck(NewNetworkCheck): #New network check class.
            if TCP in pkt and pkt[TCP].window == 4095:
                pingCount += 1
         return pingCount
+
+    def callGrandPareent(self, array: list): #Calls grandparent's getMax function, using given list.
+        result = super(NewNetworkCheck, self).getMax(array)
+        print("Grandparent Max: ", result)

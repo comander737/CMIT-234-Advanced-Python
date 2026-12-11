@@ -1,7 +1,8 @@
 # ----------------------------------------------------------------------------
 # Name: Andre Bieller
-# Description: Module to hold testing data
-# Date: December 6th, 2026
+# Assignment 7: Advanced Functions
+# Description: Test driver to simulate network traffic
+# Date: December 11th, 2026
 # ---------------------------------------------------------------------------
 
 mySubList1 = [[1, 3, 4, 5, 6, 7, 1, 2, 3, 4, 5, 6], [2, 8, 4, 6, 7, 8, 9, 10, 11, 12, 12, 13]]

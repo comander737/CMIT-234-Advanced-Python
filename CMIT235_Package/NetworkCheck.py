@@ -1,3 +1,10 @@
+# ----------------------------------------------------------------------------
+# Name: Andre Bieller
+# Assignment 7: Advanced Functions
+# Description: Test driver to simulate network traffic
+# Date: December 11th, 2026
+# ---------------------------------------------------------------------------
+
 import io
 
 import numpy as np
@@ -7,11 +14,6 @@ from scapy.layers.l2 import Ether
 from multipledispatch import dispatch
 import pandas as pd
 
-# ----------------------------------------------------------------------------
-# Name: Andre Bieller
-# Description: NetworkCheck class to help demonstrate OOP concepts
-# Date: December 6th, 2026
-# ---------------------------------------------------------------------------
 
 class NetworkCheck: #Primary class for this program. Contains most of the methods used.
 

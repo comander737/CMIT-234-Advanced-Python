@@ -1,7 +1,8 @@
 # ----------------------------------------------------------------------------
 # Name: Andre Bieller
-# Description: NewNetworkCheckClass to demonstrate overriding principals.
-# Date: December 6th, 2026
+# Assignment 7: Advanced Functions
+# Description: Test driver to simulate network traffic
+# Date: December 11th, 2026
 # ---------------------------------------------------------------------------
 
 from CMIT235_Package.NetworkCheck import NetworkCheck
@@ -27,3 +28,7 @@ class NewNetworkCheck (NetworkCheck): #Child class of NetworkCheck's class.
             count += 1
 
         return descriptiveInfo
+
+    def callSuper(self, array: list): #Calls parent's getMin function, using a given list.
+        result = super().getMin(array)
+        print("Parent Min: ", result)
